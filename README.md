@@ -15,6 +15,7 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
+```
 module mux2to1(
 input A,B,S,
 output Y
@@ -33,6 +34,7 @@ assign Y0 = (~S) & D;
 assign Y1 = S & D;
 
 endmodule
+```
 
 ## **Testbench Program
 ```
@@ -68,8 +70,6 @@ S=1; A=1; B=1; D=0; #10;
 end
 endmodule
 ```
-
-
 ## Truth Table
 
 ### 2:1 Multiplexer
@@ -124,6 +124,7 @@ o	Y1
 The waveform should agree with the truth table.
 
 ## Expected Result
+<img width="920" height="232" alt="image" src="https://github.com/user-attachments/assets/552e67ff-09ea-487f-8354-9897d6e6f2b3" />
 
 The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 
