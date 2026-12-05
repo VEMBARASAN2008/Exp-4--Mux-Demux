@@ -33,8 +33,9 @@ assign Y0 = (~S) & D;
 assign Y1 = S & D;
 
 endmodule
-```
+
 ## **Testbench Program
+```
 module tb4;
 
 reg A,B,S,D;
@@ -66,6 +67,7 @@ S=1; A=1; B=1; D=0; #10;
 
 end
 endmodule
+```
 
 
 ## Truth Table
@@ -132,7 +134,6 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 <img width="1920" height="1080" alt="Screenshot 2026-11-03 110114" src="https://github.com/user-attachments/assets/46e5e40f-e060-4d45-a09a-13b85ecb83f8" />
-
 
 ## Viva-Voce Questions
 
